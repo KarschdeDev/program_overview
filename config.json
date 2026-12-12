@@ -12,7 +12,8 @@
     { "name": "Spain",       "url": "https://free-epg.de/api/epg/es.xml.gz" },
     { "name": "Greece",      "url": "https://free-epg.de/api/epg/gr.xml.gz" },
     { "name": "Turkey",      "url": "https://free-epg.de/api/epg/tr.xml.gz" },
-    { "name": "Switzerland", "url": "https://free-epg.de/api/epg/ch.xml.gz" }
+    { "name": "Switzerland", "url": "https://free-epg.de/api/epg/ch.xml.gz" },
+    { "name": "United States", "url": "https://free-epg.de/api/epg/us.xml.gz" }
   ],
   "output_file": "output/epg.xml.gz",
   "days_back": 1,

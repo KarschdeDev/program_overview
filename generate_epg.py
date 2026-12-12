@@ -10,6 +10,7 @@ import os
 import re
 import sys
 import io
+import time
 from datetime import datetime, timedelta, timezone
 
 try:
@@ -33,15 +34,24 @@ def load_json(path):
         return json.load(f)
 
 
-def download_epg(url: str) -> bytes:
+def download_epg(url: str, retries: int = 3, retry_delay: int = 30) -> bytes:
     print(f"  Downloading: {url}")
-    r = requests.get(url, timeout=180, headers={"User-Agent": "EPGGenerator/1.0"})
-    r.raise_for_status()
-    content = r.content
-    # Auto-decompress only if actually gzipped (server may return plain XML despite .gz extension)
-    if content[:2] == b"\x1f\x8b":
-        content = gzip.decompress(content)
-    return content
+    for attempt in range(1, retries + 1):
+        r = requests.get(url, timeout=180, headers={"User-Agent": "EPGGenerator/1.0"})
+        if r.status_code == 503:
+            msg = r.content.decode("utf-8", errors="replace")[:120].strip()
+            if attempt < retries:
+                print(f"  503 ({msg}) — retrying in {retry_delay}s (attempt {attempt}/{retries})")
+                time.sleep(retry_delay)
+                continue
+            raise RuntimeError(f"503 after {retries} attempts: {msg}")
+        r.raise_for_status()
+        content = r.content
+        # Auto-decompress only if actually gzipped (server may return plain XML despite .gz extension)
+        if content[:2] == b"\x1f\x8b":
+            content = gzip.decompress(content)
+        return content
+    raise RuntimeError("download_epg: exhausted retries")
 
 
 def parse_epg(data: bytes):
