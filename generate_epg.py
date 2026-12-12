@@ -80,9 +80,11 @@ def in_window(start_str: str, days_back: int, days_ahead: int) -> bool:
 
 
 def build_output(source_channels, source_programmes, mapping, days_back, days_ahead):
+    # Skip null entries (low-confidence matches deliberately excluded)
+    active = {k: v for k, v in mapping.items() if v is not None}
     # reverse: source_id -> m3u_tvg_id
-    reverse = {v: k for k, v in mapping.items()}
-    included_source_ids = set(mapping.values())
+    reverse = {v: k for k, v in active.items()}
+    included_source_ids = set(active.values())
 
     root = ET.Element("tv", {
         "source-info-name": "EPG Generator",
