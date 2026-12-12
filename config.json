@@ -1,0 +1,15 @@
+{
+  "epg_sources": [
+    { "name": "Germany",     "url": "https://free-epg.de/api/epg/de.xml.gz" },
+    { "name": "Austria",     "url": "https://free-epg.de/api/epg/at.xml.gz" },
+    { "name": "France",      "url": "https://free-epg.de/api/epg/fr.xml.gz" },
+    { "name": "Poland",      "url": "https://free-epg.de/api/epg/pl.xml.gz" },
+    { "name": "Canada",      "url": "https://free-epg.de/api/epg/ca.xml.gz" },
+    { "name": "UK",          "url": "https://free-epg.de/api/epg/gb.xml.gz" },
+    { "name": "Netherlands", "url": "https://free-epg.de/api/epg/nl.xml.gz" },
+    { "name": "Belgium",     "url": "https://free-epg.de/api/epg/be.xml.gz" }
+  ],
+  "output_file": "output/epg.xml.gz",
+  "days_back": 1,
+  "days_ahead": 7
+}
