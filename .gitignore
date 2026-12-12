@@ -1,2 +1,4 @@
 output/epg.xml
 epg.xml/
+*.m3u
+*.m3u8
