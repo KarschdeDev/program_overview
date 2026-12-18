@@ -124,6 +124,93 @@ def build_output(source_channels, source_programmes, mapping, days_back, days_ah
     return root
 
 
+def _parse_xmltv_dt(s: str):
+    """Parse XMLTV time string '20261218140000 +0100' to UTC datetime, or None on error."""
+    if not s or len(s) < 14:
+        return None
+    try:
+        dt = datetime.strptime(s[:14], "%Y%m%d%H%M%S")
+        tz_part = s[14:].strip()
+        if len(tz_part) >= 5:
+            sign = 1 if tz_part[0] == '+' else -1
+            tz_h = int(tz_part[1:3])
+            tz_m = int(tz_part[3:5])
+            dt -= timedelta(hours=tz_h * sign, minutes=tz_m * sign)
+        return dt.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def write_json(root, output_dir: str):
+    """Write output/epg.json (today + 2 days) for the web TV guide."""
+    channel_meta = {}
+    if os.path.exists("channels.json"):
+        try:
+            for entry in load_json("channels.json"):
+                channel_meta[entry["tvg_id"]] = {
+                    "g": entry.get("group", ""),
+                    "l": entry.get("logo", "")
+                }
+        except Exception as e:
+            print(f"  Warning: could not load channels.json: {e}", file=sys.stderr)
+
+    now_utc = datetime.now(timezone.utc)
+    day_start = now_utc.replace(hour=0, minute=0, second=0, microsecond=0)
+    window_end = day_start + timedelta(days=2)
+
+    channels_dict = {}
+    for ch in root.findall("channel"):
+        ch_id = ch.get("id", "")
+        name_elem = ch.find("display-name")
+        name = name_elem.text if name_elem is not None else ch_id
+        meta = channel_meta.get(ch_id, {})
+        channels_dict[ch_id] = {
+            "id": ch_id,
+            "n": name,
+            "g": meta.get("g", ""),
+            "l": meta.get("l", ""),
+            "p": []
+        }
+
+    for prog in root.findall("programme"):
+        ch_id = prog.get("channel", "")
+        start_str = prog.get("start", "")
+        stop_str = prog.get("stop", "")
+
+        start_dt = _parse_xmltv_dt(start_str)
+        if start_dt is None or start_dt < day_start or start_dt > window_end:
+            continue
+
+        title_elem = prog.find("title")
+        title = title_elem.text if title_elem is not None else ""
+
+        desc_elem = prog.find("desc")
+        desc = ""
+        if desc_elem is not None and desc_elem.text:
+            desc = desc_elem.text[:300]
+
+        cat_elem = prog.find("category")
+        cat = cat_elem.text if cat_elem is not None else ""
+
+        if ch_id in channels_dict:
+            channels_dict[ch_id]["p"].append({
+                "s": start_str,
+                "e": stop_str,
+                "t": title,
+                "d": desc,
+                "c": cat
+            })
+
+    result = [ch for ch in channels_dict.values() if ch["p"]]
+
+    output_path = os.path.join(output_dir, "epg.json")
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, separators=(',', ':'))
+
+    size_kb = os.path.getsize(output_path) // 1024
+    print(f"JSON: {output_path} ({len(result)} channels, {size_kb} KB)")
+
+
 def main():
     config = load_json(CONFIG_FILE)
     mapping = load_json(MAPPING_FILE)
@@ -160,7 +247,8 @@ def main():
     print(f"\nBuilding output (window: -{days_back}d / +{days_ahead}d from now)...")
     root = build_output(all_channels, all_programmes, mapping, days_back, days_ahead)
 
-    os.makedirs(os.path.dirname(output_file) or ".", exist_ok=True)
+    output_dir = os.path.dirname(output_file) or "."
+    os.makedirs(output_dir, exist_ok=True)
     xml_bytes = ET.tostring(root, encoding="utf-8", xml_declaration=True)
 
     with gzip.open(output_file, "wb") as f:
@@ -168,6 +256,7 @@ def main():
 
     size_kb = os.path.getsize(output_file) // 1024
     print(f"\nDone: {output_file} ({size_kb} KB)")
+    write_json(root, output_dir)
 
 
 if __name__ == "__main__":

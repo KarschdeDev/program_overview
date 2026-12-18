@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>📺 EPG Guide</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0d0d0d;--bg2:#1a1a1a;--bg3:#252525;
+  --txt:#e8e8e8;--dim:#777;
+  --accent:#3b82f6;--green:#22c55e;--now-col:#ef4444;
+  --ch-w:100px;--time-h:32px;--row-h:64px;
+}
+html,body{height:100%;background:var(--bg);color:var(--txt);
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:13px;overflow:hidden}
+
+#app{display:flex;flex-direction:column;height:100vh}
+
+/* ── Header ─────────────────────────────────────────── */
+#hdr{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 12px;height:48px;background:var(--bg2);
+  border-bottom:1px solid #2a2a2a;flex-shrink:0;z-index:100
+}
+#hdr h1{font-size:15px;font-weight:600;white-space:nowrap}
+.day-nav{display:flex;align-items:center;gap:6px}
+.day-nav button{
+  background:var(--bg3);border:1px solid #3a3a3a;color:var(--txt);
+  padding:4px 11px;border-radius:6px;cursor:pointer;font-size:16px;line-height:1
+}
+.day-nav button:hover{background:#333}
+#day-lbl{font-size:12px;min-width:76px;text-align:center;color:var(--dim)}
+
+/* ── Tabs ────────────────────────────────────────────── */
+#tabs{
+  display:flex;overflow-x:auto;scrollbar-width:none;
+  background:var(--bg2);border-bottom:1px solid #2a2a2a;
+  flex-shrink:0;padding:0 4px
+}
+#tabs::-webkit-scrollbar{display:none}
+.tab{
+  flex-shrink:0;padding:8px 12px;background:none;
+  border:none;border-bottom:2px solid transparent;
+  color:var(--dim);cursor:pointer;font-size:12px;white-space:nowrap
+}
+.tab.active{color:var(--txt);border-bottom-color:var(--accent)}
+.tab:hover{color:var(--txt)}
+
+/* ── Guide wrapper ───────────────────────────────────── */
+#guide-wrap{
+  flex:1;overflow:auto;position:relative;
+  scrollbar-width:thin;scrollbar-color:#333 var(--bg)
+}
+#guide-wrap::-webkit-scrollbar{width:6px;height:6px}
+#guide-wrap::-webkit-scrollbar-track{background:var(--bg)}
+#guide-wrap::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+
+#guide{position:relative}
+
+/* ── Time axis ───────────────────────────────────────── */
+.time-axis{
+  position:sticky;top:0;z-index:30;
+  display:flex;height:var(--time-h);
+  background:var(--bg2);border-bottom:1px solid #2a2a2a
+}
+.col-corner{
+  width:var(--ch-w);min-width:var(--ch-w);flex:0 0 var(--ch-w);
+  position:sticky;left:0;z-index:40;
+  background:var(--bg2);border-right:1px solid #2a2a2a
+}
+.time-slots{position:relative;flex-shrink:0;height:var(--time-h)}
+.time-mark{
+  position:absolute;top:0;height:100%;
+  display:flex;align-items:center;padding-left:4px;
+  color:var(--dim);font-size:10px;white-space:nowrap;
+  border-left:1px solid #2a2a2a
+}
+
+/* ── Channel rows ────────────────────────────────────── */
+.ch-row{display:flex;height:var(--row-h);border-bottom:1px solid #1e1e1e}
+.ch-lbl{
+  width:var(--ch-w);min-width:var(--ch-w);flex:0 0 var(--ch-w);
+  position:sticky;left:0;z-index:20;
+  background:var(--bg2);border-right:1px solid #2a2a2a;
+  display:flex;flex-direction:column;align-items:center;
+  justify-content:center;padding:4px;gap:2px;overflow:hidden
+}
+.ch-logo{width:40px;height:22px;object-fit:contain;flex-shrink:0}
+.ch-name{
+  font-size:9px;color:var(--dim);text-align:center;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  max-width:92px;width:100%
+}
+.ch-progs{position:relative;flex-shrink:0;height:var(--row-h);overflow:hidden}
+
+/* ── Programmes ──────────────────────────────────────── */
+.prog{
+  position:absolute;top:3px;
+  height:calc(var(--row-h) - 6px);
+  border-radius:4px;padding:4px 6px;overflow:hidden;
+  cursor:pointer;display:flex;flex-direction:column;
+  justify-content:center;gap:1px;
+  border:1px solid transparent;
+  transition:filter .1s
+}
+.prog:hover{filter:brightness(1.35);border-color:#fff3}
+.prog.past{background:#222;color:var(--dim)}
+.prog.now{background:#14532d;color:#86efac;border-color:#22c55e44}
+.prog.future{background:#1e3558;color:#93c5fd}
+.prog-title{font-size:11px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prog-time{font-size:9px;opacity:.7;white-space:nowrap}
+
+/* ── Now line ────────────────────────────────────────── */
+#now-line{
+  position:absolute;top:0;width:2px;
+  background:var(--now-col);pointer-events:none;z-index:25;opacity:.85
+}
+
+/* ── Spinner / error ─────────────────────────────────── */
+#spinner{
+  display:flex;align-items:center;justify-content:center;
+  flex:1;color:var(--dim);font-size:14px;gap:10px
+}
+.spin{
+  width:20px;height:20px;border:2px solid #333;
+  border-top-color:var(--accent);border-radius:50%;
+  animation:spin .7s linear infinite
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+#err{display:none;color:#f87171;padding:24px;text-align:center;flex:1}
+
+/* ── Modal ───────────────────────────────────────────── */
+#overlay{
+  display:none;position:fixed;inset:0;
+  background:#0009;z-index:1000;align-items:flex-end
+}
+#overlay.open{display:flex}
+#modal{
+  background:var(--bg2);border-radius:16px 16px 0 0;
+  padding:16px 20px 36px;width:100%;max-height:72vh;overflow-y:auto;
+  animation:slideup .22s ease-out
+}
+@keyframes slideup{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.handle{width:36px;height:4px;background:#444;border-radius:2px;margin:0 auto 16px}
+#m-ch{font-size:11px;color:var(--dim);margin-bottom:4px}
+#m-title{font-size:17px;font-weight:600;margin-bottom:6px;line-height:1.3}
+#m-time{font-size:12px;color:var(--accent);margin-bottom:10px}
+#m-cat{
+  display:none;background:#2a2a2a;padding:2px 10px;
+  border-radius:10px;font-size:11px;margin-bottom:10px
+}
+#m-desc{font-size:13px;line-height:1.6;color:#bbb}
+</style>
+</head>
+<body>
+<div id="app">
+  <header id="hdr">
+    <h1>📺 EPG</h1>
+    <div class="day-nav">
+      <button id="btn-prev">&#8249;</button>
+      <span id="day-lbl"></span>
+      <button id="btn-next">&#8250;</button>
+    </div>
+  </header>
+  <nav id="tabs"></nav>
+  <div id="spinner"><div class="spin"></div>Loading…</div>
+  <div id="err"></div>
+  <div id="guide-wrap" style="display:none"><div id="guide"></div></div>
+</div>
+
+<div id="overlay">
+  <div id="modal">
+    <div class="handle"></div>
+    <p id="m-ch"></p>
+    <h2 id="m-title"></h2>
+    <p id="m-time"></p>
+    <span id="m-cat"></span>
+    <p id="m-desc"></p>
+  </div>
+</div>
+
+<script>
+const PPM = 3;           // pixels per minute
+const CH_W = 100;        // channel column px
+const TIME_H = 32;       // time axis px
+const ROW_H = 64;        // row height px
+const DAY_MINS = 24*60;
+const CONTENT_W = DAY_MINS * PPM; // 4320px
+
+// Tab groups: order matters, first match wins
+const GROUPS = [
+  {key:'Germany',      match:g=>g==='Germany'||g==='Germany HEVC', label:'🇩🇪 Germany'},
+  {key:'Austria',      match:g=>g==='Austria',                      label:'🇦🇹 Austria'},
+  {key:'Switzerland',  match:g=>g==='Switzerland',                   label:'🇨🇭 Switzerland'},
+  {key:'France',       match:g=>g==='France',                        label:'🇫🇷 France'},
+  {key:'USA',          match:g=>g.includes('United States'),         label:'🇺🇸 USA'},
+  {key:'VIP Sports',   match:g=>g==='VIP Sports',                    label:'🏆 VIP Sports'},
+  {key:'Greece',       match:g=>g==='Greece',                        label:'🇬🇷 Greece'},
+  {key:'Albania',      match:g=>g==='Albania',                       label:'🇦🇱 Albania'},
+  {key:'Albania Sport',match:g=>g==='Albania Sport',                 label:'🇦🇱 Albania Sport'},
+  {key:'Italy',        match:g=>g==='Italia'||g==='Italy',           label:'🇮🇹 Italy'},
+  {key:'Poland',       match:g=>g==='Poland',                        label:'🇵🇱 Poland'},
+  {key:'Other',        match:()=>true,                               label:'🌍 Other'},
+];
+
+function groupKey(g=''){
+  for(const cfg of GROUPS) if(cfg.match(g)) return cfg.key;
+  return 'Other';
+}
+function groupLabel(key){return GROUPS.find(c=>c.key===key)?.label??key}
+
+// ── Time helpers ─────────────────────────────────────────────────────────────
+
+function parseXmltvTime(s){
+  if(!s||s.length<14) return null;
+  const y=+s.slice(0,4),mo=+s.slice(4,6)-1,d=+s.slice(6,8);
+  const h=+s.slice(8,10),mi=+s.slice(10,12),se=+s.slice(12,14);
+  const tz=s.slice(14).trim();
+  let off=0;
+  if(tz.length>=5){
+    const sign=tz[0]==='+'?1:-1;
+    off=sign*(+tz.slice(1,3)*60+ +tz.slice(3,5))*60000;
+  }
+  return new Date(Date.UTC(y,mo,d,h,mi,se)-off);
+}
+
+// Return UTC ms for midnight Berlin time on dateStr "YYYY-MM-DD"
+function berlinDayStart(dateStr){
+  const[y,m,d]=dateStr.split('-').map(Number);
+  const noon=new Date(Date.UTC(y,m-1,d,12,0,0));
+  const p=new Intl.DateTimeFormat('en',{timeZone:'Europe/Berlin',
+    hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(noon);
+  const bh=+p.find(x=>x.type==='hour').value;
+  const bm=+p.find(x=>x.type==='minute').value;
+  const offMs=(bh-12)*3600000+bm*60000;
+  return Date.UTC(y,m-1,d,0,0,0)-offMs;
+}
+
+// "YYYY-MM-DD" for a given Date in Berlin timezone
+function berlinDateStr(date){
+  const p=new Intl.DateTimeFormat('en',{timeZone:'Europe/Berlin',
+    year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date);
+  return p.find(x=>x.type==='year').value+'-'+
+         p.find(x=>x.type==='month').value+'-'+
+         p.find(x=>x.type==='day').value;
+}
+
+// "HH:MM" in Berlin timezone
+function berlinHHMM(date){
+  const p=new Intl.DateTimeFormat('de',{timeZone:'Europe/Berlin',
+    hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(date);
+  return p.find(x=>x.type==='hour').value+':'+p.find(x=>x.type==='minute').value;
+}
+
+// Full formatted string for modal "Mo., 18. Dez. 10:30"
+function berlinFull(date){
+  return new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',
+    weekday:'short',day:'numeric',month:'short',
+    hour:'2-digit',minute:'2-digit',hour12:false}).format(date);
+}
+
+// ── State ────────────────────────────────────────────────────────────────────
+
+let epgData=null;
+let activeKey='Germany';
+let selDate=berlinDateStr(new Date());
+
+// ── Render ───────────────────────────────────────────────────────────────────
+
+function renderDayLabel(){
+  const[y,m,d]=selDate.split('-').map(Number);
+  const ref=new Date(Date.UTC(y,m-1,d,12));
+  const today=berlinDateStr(new Date());
+  const tmrw=berlinDateStr(new Date(Date.now()+86400000));
+  let lbl;
+  if(selDate===today) lbl='Heute';
+  else if(selDate===tmrw) lbl='Morgen';
+  else lbl=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',
+    weekday:'short',day:'numeric',month:'short'}).format(ref);
+  document.getElementById('day-lbl').textContent=lbl;
+}
+
+function renderGuide(){
+  const guide=document.getElementById('guide');
+  guide.innerHTML='';
+
+  const dayMs=berlinDayStart(selDate);
+  const now=Date.now();
+  const today=berlinDateStr(new Date());
+  const channels=epgData.filter(ch=>groupKey(ch.g||'')===activeKey);
+
+  // Time axis
+  const axis=document.createElement('div');
+  axis.className='time-axis';
+
+  const corner=document.createElement('div');
+  corner.className='col-corner';
+  axis.appendChild(corner);
+
+  const slots=document.createElement('div');
+  slots.className='time-slots';
+  slots.style.width=CONTENT_W+'px';
+  for(let min=0;min<DAY_MINS;min+=30){
+    const mark=document.createElement('div');
+    mark.className='time-mark';
+    mark.style.left=(min*PPM)+'px';
+    mark.textContent=berlinHHMM(new Date(dayMs+min*60000));
+    slots.appendChild(mark);
+  }
+  axis.appendChild(slots);
+  guide.appendChild(axis);
+
+  // Channel rows
+  channels.forEach(ch=>{
+    const row=document.createElement('div');
+    row.className='ch-row';
+
+    const lbl=document.createElement('div');
+    lbl.className='ch-lbl';
+    if(ch.l){
+      const img=document.createElement('img');
+      img.className='ch-logo';
+      img.src=ch.l;img.alt='';img.loading='lazy';
+      img.onerror=()=>img.style.display='none';
+      lbl.appendChild(img);
+    }
+    const nm=document.createElement('div');
+    nm.className='ch-name';nm.textContent=ch.n;
+    lbl.appendChild(nm);
+    row.appendChild(lbl);
+
+    const progs=document.createElement('div');
+    progs.className='ch-progs';
+    progs.style.width=CONTENT_W+'px';
+
+    (ch.p||[]).forEach(p=>{
+      const st=parseXmltvTime(p.s);
+      const en=parseXmltvTime(p.e);
+      if(!st||!en) return;
+
+      const stMs=st.getTime(),enMs=en.getTime();
+      const stMin=(stMs-dayMs)/60000;
+      const durMin=(enMs-stMs)/60000;
+
+      if(stMin>=DAY_MINS||stMin+durMin<=0) return;
+
+      const cStart=Math.max(0,stMin);
+      const cEnd=Math.min(DAY_MINS,stMin+durMin);
+      const cDur=cEnd-cStart;
+      if(cDur<1) return;
+
+      const el=document.createElement('div');
+      el.className='prog';
+      if(enMs<=now) el.classList.add('past');
+      else if(stMs<=now) el.classList.add('now');
+      else el.classList.add('future');
+
+      el.style.left=(cStart*PPM+1)+'px';
+      el.style.width=Math.max(cDur*PPM-2,16)+'px';
+
+      const tEl=document.createElement('div');
+      tEl.className='prog-title';tEl.textContent=p.t;
+      el.appendChild(tEl);
+
+      const tmEl=document.createElement('div');
+      tmEl.className='prog-time';tmEl.textContent=berlinHHMM(st);
+      el.appendChild(tmEl);
+
+      el.addEventListener('click',()=>openModal(ch,p,st,en));
+      progs.appendChild(el);
+    });
+
+    row.appendChild(progs);
+    guide.appendChild(row);
+  });
+
+  // Now line (only on today)
+  const nowMins=(now-dayMs)/60000;
+  if(selDate===today&&nowMins>=0&&nowMins<DAY_MINS){
+    const line=document.createElement('div');
+    line.id='now-line';
+    line.style.left=(CH_W+nowMins*PPM)+'px';
+    line.style.height=(TIME_H+channels.length*ROW_H)+'px';
+    guide.appendChild(line);
+  }
+
+  // Scroll to now-30 (today) or 06:00 (other days)
+  const wrap=document.getElementById('guide-wrap');
+  requestAnimationFrame(()=>{
+    if(selDate===today){
+      wrap.scrollLeft=Math.max(0,nowMins-30)*PPM;
+    } else {
+      wrap.scrollLeft=6*60*PPM; // 06:00
+    }
+  });
+}
+
+// ── Modal ────────────────────────────────────────────────────────────────────
+
+function openModal(ch,prog,st,en){
+  document.getElementById('m-ch').textContent=ch.n;
+  document.getElementById('m-title').textContent=prog.t;
+  document.getElementById('m-time').textContent=berlinFull(st)+' – '+berlinHHMM(en)+' Uhr';
+  const cat=document.getElementById('m-cat');
+  if(prog.c){cat.textContent=prog.c;cat.style.display='inline-block'}
+  else cat.style.display='none';
+  document.getElementById('m-desc').textContent=prog.d||'';
+  document.getElementById('overlay').classList.add('open');
+}
+
+document.getElementById('overlay').addEventListener('click',e=>{
+  if(e.target===e.currentTarget) e.currentTarget.classList.remove('open');
+});
+
+// ── Tabs ─────────────────────────────────────────────────────────────────────
+
+function buildTabs(){
+  const groups=new Set(epgData.map(ch=>ch.g||''));
+  const keys=[];
+  for(const cfg of GROUPS){
+    for(const g of groups){
+      if(cfg.match(g)&&!keys.includes(cfg.key)){keys.push(cfg.key);break}
+    }
+  }
+  if(!keys.includes(activeKey)&&keys.length) activeKey=keys[0];
+
+  const nav=document.getElementById('tabs');
+  nav.innerHTML='';
+  keys.forEach(key=>{
+    const btn=document.createElement('button');
+    btn.className='tab'+(key===activeKey?' active':'');
+    btn.textContent=groupLabel(key);
+    btn.addEventListener('click',()=>{
+      activeKey=key;
+      nav.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      renderGuide();
+    });
+    nav.appendChild(btn);
+  });
+}
+
+// ── Day navigation ───────────────────────────────────────────────────────────
+
+function shiftDay(delta){
+  const[y,m,d]=selDate.split('-').map(Number);
+  selDate=berlinDateStr(new Date(Date.UTC(y,m-1,d+delta,12)));
+  renderDayLabel();
+  renderGuide();
+}
+
+document.getElementById('btn-prev').addEventListener('click',()=>shiftDay(-1));
+document.getElementById('btn-next').addEventListener('click',()=>shiftDay(+1));
+
+// ── Init ─────────────────────────────────────────────────────────────────────
+
+(async function init(){
+  renderDayLabel();
+  try{
+    const r=await fetch('output/epg.json');
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    epgData=await r.json();
+  }catch(e){
+    document.getElementById('spinner').style.display='none';
+    const err=document.getElementById('err');
+    err.textContent='EPG data could not be loaded: '+e.message;
+    err.style.display='block';
+    return;
+  }
+  document.getElementById('spinner').style.display='none';
+  document.getElementById('guide-wrap').style.display='';
+  buildTabs();
+  renderGuide();
+})();
+</script>
+</body>
+</html>
