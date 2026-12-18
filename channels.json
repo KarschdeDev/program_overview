@@ -1,5 +1,11 @@
 [
   {
+    "tvg_id": "21 Popullore AL",
+    "tvg_name": "RTV 21 Popullore FHD VIP AL",
+    "group": "Albania",
+    "logo": ""
+  },
+  {
     "tvg_id": "ABC News AL",
     "tvg_name": "Abc News FHD VIP AL",
     "group": "Albania",
@@ -26,12 +32,6 @@
   {
     "tvg_id": "ID Xtra HD AL",
     "tvg_name": "ID Xtra FHD VIP AL",
-    "group": "Albania",
-    "logo": ""
-  },
-  {
-    "tvg_id": "21 Popullore AL",
-    "tvg_name": "RTV 21 Popullore FHD VIP AL",
     "group": "Albania",
     "logo": ""
   },
@@ -96,16 +96,16 @@
     "logo": "https://iptvdashboard.com/logos/albania/supersport-kosova-3-al.png"
   },
   {
-    "tvg_id": "ATV2",
-    "tvg_name": "ATV 2 HD AT",
-    "group": "Austria",
-    "logo": "http://tugapt.com/picons/atv2.png"
-  },
-  {
     "tvg_id": "ATV",
     "tvg_name": "ATV AT",
     "group": "Austria",
     "logo": "http://tugapt.com/picons/atvhd.png"
+  },
+  {
+    "tvg_id": "ATV2",
+    "tvg_name": "ATV 2 HD AT",
+    "group": "Austria",
+    "logo": "http://tugapt.com/picons/atv2.png"
   },
   {
     "tvg_id": "N24Doku",
@@ -126,6 +126,12 @@
     "logo": "http://tugapt.com/picons/oe24.png"
   },
   {
+    "tvg_id": "ORF III",
+    "tvg_name": "ORF 3 HD AT",
+    "group": "Austria",
+    "logo": "http://tugapt.com/picons/orf3hd.png"
+  },
+  {
     "tvg_id": "ORF1",
     "tvg_name": "ORF 1 HD AT",
     "group": "Austria",
@@ -138,10 +144,10 @@
     "logo": "http://tugapt.com/picons/orf2hd.png"
   },
   {
-    "tvg_id": "ORF III",
-    "tvg_name": "ORF 3 HD AT",
+    "tvg_id": "PULS 4",
+    "tvg_name": "Puls 4 AT",
     "group": "Austria",
-    "logo": "http://tugapt.com/picons/orf3hd.png"
+    "logo": "http://tugapt.com/picons/puls4.png"
   },
   {
     "tvg_id": "Puls24",
@@ -150,28 +156,22 @@
     "logo": "http://tugapt.com/picons/puls24.png"
   },
   {
-    "tvg_id": "PULS 4",
-    "tvg_name": "Puls 4 AT",
-    "group": "Austria",
-    "logo": "http://tugapt.com/picons/puls4.png"
-  },
-  {
     "tvg_id": "ServusTV",
     "tvg_name": "Servus TV AT",
     "group": "Austria",
     "logo": "http://tugapt.com/picons/servustvhdde.png"
   },
   {
-    "tvg_id": "sixx",
-    "tvg_name": "Sixx AT",
-    "group": "Austria",
-    "logo": "http://tugapt.com/picons/sixx.png"
-  },
-  {
     "tvg_id": "Sport1",
     "tvg_name": "Sport1+ HD AT",
     "group": "Austria",
     "logo": "https://img.sport-tv-guide.live/images/tv-station-de-sport1-plus-149.png"
+  },
+  {
+    "tvg_id": "sixx",
+    "tvg_name": "Sixx AT",
+    "group": "Austria",
+    "logo": "http://tugapt.com/picons/sixx.png"
   },
   {
     "tvg_id": "13eme Rue HD FR",
@@ -186,12 +186,6 @@
     "logo": "http://tugapt.com/picons/6terhdfr.png"
   },
   {
-    "tvg_id": "Aplus International FR",
-    "tvg_name": "A+ FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/aplus.png"
-  },
-  {
     "tvg_id": "Action FR",
     "tvg_name": "Action FHD FR",
     "group": "France",
@@ -202,6 +196,12 @@
     "tvg_name": "Animaux FHD FR",
     "group": "France",
     "logo": "http://tugapt.com/picons/animauxhdfr.png"
+  },
+  {
+    "tvg_id": "Aplus International FR",
+    "tvg_name": "A+ FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/aplus.png"
   },
   {
     "tvg_id": "Arte FR",
@@ -228,22 +228,16 @@
     "logo": "http://tugapt.com/picons/boingfr.png"
   },
   {
-    "tvg_id": "Canal 8 FR",
-    "tvg_name": "C-8 FHD FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/c8fr.png"
-  },
-  {
-    "tvg_id": "Canal News FR",
-    "tvg_name": "C-News FHD FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/cnewshd.png"
-  },
-  {
     "tvg_id": "CANALPlus Cinema FR",
     "tvg_name": "CANAL+ Cinema FHD FR",
     "group": "France",
     "logo": "http://tugapt.com/picons/canalpluscinemahdfr.png"
+  },
+  {
+    "tvg_id": "CANALPlus Decale FR",
+    "tvg_name": "CANAL+ Sport 360 FHD FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/canalplusdecalehdfr.png"
   },
   {
     "tvg_id": "CANALPlus FR",
@@ -264,16 +258,22 @@
     "logo": "http://tugapt.com/picons/canalplusserieshdfr.png"
   },
   {
-    "tvg_id": "CANALPlus Decale FR",
-    "tvg_name": "CANAL+ Sport 360 FHD FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/canalplusdecalehdfr.png"
-  },
-  {
     "tvg_id": "CANALPlus Sport FR",
     "tvg_name": "CANAL+ Sport FHD FR",
     "group": "France",
     "logo": "http://tugapt.com/picons/canalplussporthdfr.png"
+  },
+  {
+    "tvg_id": "Canal 8 FR",
+    "tvg_name": "C-8 FHD FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/c8fr.png"
+  },
+  {
+    "tvg_id": "Canal News FR",
+    "tvg_name": "C-News FHD FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/cnewshd.png"
   },
   {
     "tvg_id": "Cartoon Network FR",
@@ -372,16 +372,16 @@
     "logo": "http://tugapt.com/picons/france2hd.png"
   },
   {
-    "tvg_id": "GolfPlus FR",
-    "tvg_name": "GOLF+ FHD FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/golfplushdfr.png"
-  },
-  {
     "tvg_id": "Golf Channel FR",
     "tvg_name": "Golf Channel FHD FR",
     "group": "France",
     "logo": "http://tugapt.com/picons/golfchannel.png"
+  },
+  {
+    "tvg_id": "GolfPlus FR",
+    "tvg_name": "GOLF+ FHD FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/golfplushdfr.png"
   },
   {
     "tvg_id": "Gulli FR",
@@ -438,6 +438,12 @@
     "logo": "http://tugapt.com/picons/mtvhits.png"
   },
   {
+    "tvg_id": "Melody FR",
+    "tvg_name": "Mélody FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/melody.png"
+  },
+  {
     "tvg_id": "Mezzo Live HD FR",
     "tvg_name": "Mezzo Live FHD FR",
     "group": "France",
@@ -450,22 +456,16 @@
     "logo": "http://tugapt.com/picons/mycuisine.png"
   },
   {
-    "tvg_id": "MySports 1 FR",
-    "tvg_name": "MySports 1 FHD FR [Multi-Language]",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/mysports1hd.png"
-  },
-  {
     "tvg_id": "MySports  FR",
     "tvg_name": "MySports FHD FR [Multi-Language]",
     "group": "France",
     "logo": "http://tugapt.com/picons/mysportshd.png"
   },
   {
-    "tvg_id": "Melody FR",
-    "tvg_name": "Mélody FR",
+    "tvg_id": "MySports 1 FR",
+    "tvg_name": "MySports 1 FHD FR [Multi-Language]",
     "group": "France",
-    "logo": "http://tugapt.com/picons/melody.png"
+    "logo": "http://tugapt.com/picons/mysports1hd.png"
   },
   {
     "tvg_id": "Nat Geo Wild FR",
@@ -480,6 +480,12 @@
     "logo": "http://tugapt.com/picons/nationalgeographichd.png"
   },
   {
+    "tvg_id": "Nickelodeon FR",
+    "tvg_name": "Nickelodeon FHD FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/nickelodeonfr.png"
+  },
+  {
     "tvg_id": "Nickelodeon Plus1 FR",
     "tvg_name": "Nickelodeon +1 FHD FR",
     "group": "France",
@@ -490,12 +496,6 @@
     "tvg_name": "Nickelodeon 4 Teen FHD FR",
     "group": "France",
     "logo": "http://tugapt.com/picons/nickelodeon4teen.png"
-  },
-  {
-    "tvg_id": "Nickelodeon FR",
-    "tvg_name": "Nickelodeon FHD FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/nickelodeonfr.png"
   },
   {
     "tvg_id": "OCS City FR",
@@ -582,16 +582,16 @@
     "logo": "http://tugapt.com/picons/rtl9hdfr.png"
   },
   {
-    "tvg_id": "Seasons FR",
-    "tvg_name": "Seasons FHD FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/seasons.png"
-  },
-  {
     "tvg_id": "STINGRAY brava FR",
     "tvg_name": "Stingray Brava FHD FR",
     "group": "France",
     "logo": "http://tugapt.com/picons/stingraybrava.png"
+  },
+  {
+    "tvg_id": "Seasons FR",
+    "tvg_name": "Seasons FHD FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/seasons.png"
   },
   {
     "tvg_id": "Syfy HD FR",
@@ -630,6 +630,12 @@
     "logo": "http://tugapt.com/picons/tv8montblanc.png"
   },
   {
+    "tvg_id": "TeleToonPlus Plus1 FR",
+    "tvg_name": "téléTOON+1 FHD FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/teletoonplushd.png"
+  },
+  {
     "tvg_id": "Toonami FR",
     "tvg_name": "Toonami FHD FR",
     "group": "France",
@@ -642,16 +648,16 @@
     "logo": "http://tugapt.com/picons/traceafrica.png"
   },
   {
-    "tvg_id": "Trace Tropical FR",
-    "tvg_name": "Trace CARRIBEAN FHD FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/tracetropicalhd.png"
-  },
-  {
     "tvg_id": "Trace Sport Stars FR",
     "tvg_name": "Trace Sport Stars FHD FR",
     "group": "France",
     "logo": "http://tugapt.com/picons/tracesportstars.png"
+  },
+  {
+    "tvg_id": "Trace Tropical FR",
+    "tvg_name": "Trace CARRIBEAN FHD FR",
+    "group": "France",
+    "logo": "http://tugapt.com/picons/tracetropicalhd.png"
   },
   {
     "tvg_id": "Trace Urban HD FR",
@@ -750,12 +756,6 @@
     "logo": "http://tugapt.com/picons/serieclubhdfr.png"
   },
   {
-    "tvg_id": "TeleToonPlus Plus1 FR",
-    "tvg_name": "téléTOON+1 FHD FR",
-    "group": "France",
-    "logo": "http://tugapt.com/picons/teletoonplushd.png"
-  },
-  {
     "tvg_id": "123.tv DE",
     "tvg_name": "1-2-3 TV HD DE",
     "group": "Germany",
@@ -786,16 +786,34 @@
     "logo": "http://tugapt.com/picons/ardalphade.png"
   },
   {
+    "tvg_id": "ATV DE",
+    "tvg_name": "a.tv FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/a.tvhd.png"
+  },
+  {
     "tvg_id": "AXN DE",
     "tvg_name": "AXN HD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/axnhdde.png"
   },
   {
+    "tvg_id": "Allgäu TV HD DE",
+    "tvg_name": "Allgäu TV HD DE",
+    "group": "Germany",
+    "logo": "https://cdn.hd-plus.de/senderlogos/bright-cropped/24578-1.png"
+  },
+  {
     "tvg_id": "Animal Planet DE",
     "tvg_name": "Animal Planet HD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/animalplanethdde.png"
+  },
+  {
+    "tvg_id": "Anixe Serie FHD DE",
+    "tvg_name": "Anixe Serie FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/anixeserie-de.png"
   },
   {
     "tvg_id": "Augsburg TV DE",
@@ -820,6 +838,12 @@
     "tvg_name": "Baby TV DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/babytvde.png"
+  },
+  {
+    "tvg_id": "Baden TV HD DE",
+    "tvg_name": "Baden TV HD DE",
+    "group": "Germany",
+    "logo": "https://www.lyngsat-logo.com/logo/tv/bb/baden-tv-de.png"
   },
   {
     "tvg_id": "Bergblick DE",
@@ -852,6 +876,12 @@
     "logo": "http://tugapt.com/picons/classicade.png"
   },
   {
+    "tvg_id": "COMEDY CENTRAL DE",
+    "tvg_name": "Comedy Central DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/vivacomedycentralde.png"
+  },
+  {
     "tvg_id": "Cartoon Network DE",
     "tvg_name": "Cartoon Network DE",
     "group": "Germany",
@@ -862,12 +892,6 @@
     "tvg_name": "Channel 21 DE",
     "group": "Germany",
     "logo": "https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/germany/channel-21-de.png"
-  },
-  {
-    "tvg_id": "COMEDY CENTRAL DE",
-    "tvg_name": "Comedy Central DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/vivacomedycentralde.png"
   },
   {
     "tvg_id": "Comedy Central DE",
@@ -888,16 +912,124 @@
     "logo": "https://iptvdashboard.com/logos/germany/dazn1-de.png"
   },
   {
-    "tvg_id": "DAZN DE",
-    "tvg_name": "DAZN 2 Bar FHD DE",
+    "tvg_id": "DAZN 10 [Live Event] FHD DE",
+    "tvg_name": "DAZN 10 [Live Event] FHD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/dazn.png"
+    "logo": "https://iptvdashboard.com/logos/germany/dazn10live-de.png"
   },
   {
     "tvg_id": "DAZN 2 HD DE",
     "tvg_name": "DAZN 2 [Live Event] FHD DE",
     "group": "Germany",
     "logo": "https://iptvdashboard.com/logos/germany/dazn2-de.png"
+  },
+  {
+    "tvg_id": "DAZN 3 [Live Event] FHD DE",
+    "tvg_name": "DAZN 3 [Live Event] FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/dazn3live-de.png"
+  },
+  {
+    "tvg_id": "DAZN 4 [Live Event] FHD DE",
+    "tvg_name": "DAZN 4 [Live Event] FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/dazn4live-de.png"
+  },
+  {
+    "tvg_id": "DAZN 5 [Live Event] FHD DE",
+    "tvg_name": "DAZN 5 [Live Event] FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/dazn5live-de.png"
+  },
+  {
+    "tvg_id": "DAZN 6 [Live Event] FHD DE",
+    "tvg_name": "DAZN 6 [Live Event] FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/dazn6live-de.png"
+  },
+  {
+    "tvg_id": "DAZN 7 [Live Event] FHD DE",
+    "tvg_name": "DAZN 7 [Live Event] FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/dazn7live-de.png"
+  },
+  {
+    "tvg_id": "DAZN 8 [Live Event] FHD DE",
+    "tvg_name": "DAZN 8 [Live Event] FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/dazn8live-de.png"
+  },
+  {
+    "tvg_id": "DAZN 9 [Live Event] FHD DE",
+    "tvg_name": "DAZN 9 [Live Event] FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/dazn9live-de.png"
+  },
+  {
+    "tvg_id": "DAZN DE",
+    "tvg_name": "DAZN 2 Bar FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/dazn.png"
+  },
+  {
+    "tvg_id": "DAZN DE | Event 11",
+    "tvg_name": "DAZN DE | Event 11",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
+    "tvg_id": "DAZN | Eurosport 1 FHD DE",
+    "tvg_name": "DAZN | Eurosport 1 FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/eurosport1-de.png"
+  },
+  {
+    "tvg_id": "DAZN | Eurosport 2 FHD DE",
+    "tvg_name": "DAZN | Eurosport 2 FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/eurosport2-de.png"
+  },
+  {
+    "tvg_id": "DAZN | Event 1 FHD DE",
+    "tvg_name": "DAZN | Event 1 FHD DE",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
+    "tvg_id": "DAZN | Event 2 FHD DE",
+    "tvg_name": "DAZN | Event 2 FHD DE",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
+    "tvg_id": "DAZN | FAST+ FHD DE",
+    "tvg_name": "DAZN | FAST+ FHD DE",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
+    "tvg_id": "DAZN | RISE FHD DE",
+    "tvg_name": "DAZN | RISE FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/dazn-rise-de.png"
+  },
+  {
+    "tvg_id": "DAZN | Red Bull TV FHD DE",
+    "tvg_name": "DAZN | Red Bull TV FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/redbulltv-de.png"
+  },
+  {
+    "tvg_id": "DELUXE MUSIC DE",
+    "tvg_name": "Deluxe Music DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/deluxemusicde.png"
+  },
+  {
+    "tvg_id": "DF1 FHD DE",
+    "tvg_name": "DF1 FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/df1-de.png"
   },
   {
     "tvg_id": "DMAX DE",
@@ -912,28 +1044,22 @@
     "logo": "http://tugapt.com/picons/dw.png"
   },
   {
-    "tvg_id": "Der Aktionar TV DE",
-    "tvg_name": "Dabei TV FHD DE",
-    "group": "Germany",
-    "logo": "https://img.netzwelt.de/dw1600_dh900_sw208_sh117_sx6_sy51_sr16x9_nu2/picture/original/2020/05/aktionaer-tv-sender-logo-275883.png"
-  },
-  {
     "tvg_id": "Das Erste DE",
     "tvg_name": "Das Erste DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/daserstede.png"
   },
   {
-    "tvg_id": "DELUXE MUSIC DE",
-    "tvg_name": "Deluxe Music DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/deluxemusicde.png"
-  },
-  {
     "tvg_id": "Deluxe Music DE",
     "tvg_name": "Deluxe Music FHD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/deluxemusichd.png"
+  },
+  {
+    "tvg_id": "Der Aktionar TV DE",
+    "tvg_name": "Dabei TV FHD DE",
+    "group": "Germany",
+    "logo": "https://img.netzwelt.de/dw1600_dh900_sw208_sh117_sx6_sy51_sr16x9_nu2/picture/original/2020/05/aktionaer-tv-sender-logo-275883.png"
   },
   {
     "tvg_id": "Deutsches Musik Fernsehen DE",
@@ -960,12 +1086,6 @@
     "logo": "http://tugapt.com/picons/disneychannelde.png"
   },
   {
-    "tvg_id": "euronews DE",
-    "tvg_name": "Euronews DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/euronews.png"
-  },
-  {
     "tvg_id": "EUROSPORT 1 DE",
     "tvg_name": "Eurosport 1 HD DE",
     "group": "Germany",
@@ -990,16 +1110,16 @@
     "logo": "http://tugapt.com/picons/fixandfoxi.png"
   },
   {
-    "tvg_id": "Travel Channel Deutschland DE",
-    "tvg_name": "Germany Comedy HD DE",
+    "tvg_id": "Folx TV DE",
+    "tvg_name": "Folx TV DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/germanycomedyde.png"
+    "logo": ""
   },
   {
-    "tvg_id": "HSE DE",
-    "tvg_name": "Germany Thriller HD DE",
+    "tvg_id": "Franken HD DE",
+    "tvg_name": "Franken HD DE",
     "group": "Germany",
-    "logo": "https://www.lyngsat-logo.com/logo/tv/hh/hse-de.png"
+    "logo": ""
   },
   {
     "tvg_id": "HGTV UK",
@@ -1008,22 +1128,28 @@
     "logo": "https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/germany/hgtv-de.png"
   },
   {
-    "tvg_id": "hr-fernsehen DE",
-    "tvg_name": "HR DE",
+    "tvg_id": "HISTORY HD DE",
+    "tvg_name": "History HD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/hrde.png"
+    "logo": "http://tugapt.com/picons/historyhdde.png"
+  },
+  {
+    "tvg_id": "HSE DE",
+    "tvg_name": "Germany Thriller HD DE",
+    "group": "Germany",
+    "logo": "https://www.lyngsat-logo.com/logo/tv/hh/hse-de.png"
+  },
+  {
+    "tvg_id": "Health TV DE",
+    "tvg_name": "Pearl TV HD DE",
+    "group": "Germany",
+    "logo": "https://www.healthtv.de/img/healthtv_logo.png"
   },
   {
     "tvg_id": "Heimatkanal DE",
     "tvg_name": "Heimatikanal DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/heimatkanalde.png"
-  },
-  {
-    "tvg_id": "HISTORY HD DE",
-    "tvg_name": "History HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/historyhdde.png"
   },
   {
     "tvg_id": "Jukebox DE",
@@ -1038,16 +1164,16 @@
     "logo": "http://tugapt.com/picons/juniorde.png"
   },
   {
+    "tvg_id": "Just Cooking FHD DE",
+    "tvg_name": "Just Cooking FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/justcooking-de.png"
+  },
+  {
     "tvg_id": "Juwelo DE",
     "tvg_name": "Juwelo FHD DE",
     "group": "Germany",
     "logo": "https://www.lyngsat-logo.com/logo/tv/jj/juwelo_tv_de.png"
-  },
-  {
-    "tvg_id": "k-tv DE",
-    "tvg_name": "K-TV FHD DE",
-    "group": "Germany",
-    "logo": "https://iptvdashboard.com/logos/germany/ktv-de.png"
   },
   {
     "tvg_id": "KIKA DE",
@@ -1068,10 +1194,10 @@
     "logo": "http://tugapt.com/picons/mdrhdde.png"
   },
   {
-    "tvg_id": "Mediaset DE",
-    "tvg_name": "MEINE EINKAUFSWELT DE",
+    "tvg_id": "MTV DE",
+    "tvg_name": "MTV FHD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/mediashopde.png"
+    "logo": "http://tugapt.com/picons/mtvhd.png"
   },
   {
     "tvg_id": "MTV Dance DE",
@@ -1080,16 +1206,16 @@
     "logo": "http://tugapt.com/picons/mtvdancede.png"
   },
   {
-    "tvg_id": "MTV DE",
-    "tvg_name": "MTV FHD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/mtvhd.png"
-  },
-  {
     "tvg_id": "MTV Hits DE",
     "tvg_name": "MTV Hits DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/mtvhits.png"
+  },
+  {
+    "tvg_id": "Mainfranken Würzburg TV HD DE",
+    "tvg_name": "Mainfranken Würzburg TV HD DE",
+    "group": "Germany",
+    "logo": ""
   },
   {
     "tvg_id": "Marco Polo TV DE",
@@ -1098,16 +1224,16 @@
     "logo": "https://iptvdashboard.com/logos/germany/marcopolotv-de.png"
   },
   {
+    "tvg_id": "Mediaset DE",
+    "tvg_name": "MEINE EINKAUFSWELT DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/mediashopde.png"
+  },
+  {
     "tvg_id": "Motorvision DE",
     "tvg_name": "Motorvision TV DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/motorvisiontvde.png"
-  },
-  {
-    "tvg_id": "münchen.tv DE",
-    "tvg_name": "Munchen TV FHD DE",
-    "group": "Germany",
-    "logo": "https://cdn-radiotime-logos.tunein.com/s78189g.png"
   },
   {
     "tvg_id": "N24 Doku DE",
@@ -1122,16 +1248,22 @@
     "logo": "http://tugapt.com/picons/ndrhdde.png"
   },
   {
+    "tvg_id": "NOW US DE",
+    "tvg_name": "Now [US] FHD DE",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
     "tvg_id": "NRJ Hits FR",
     "tvg_name": "NRJ Hits DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/nrjhits.png"
   },
   {
-    "tvg_id": "National Geographic Wild HD DE",
-    "tvg_name": "Nat Geo Wild DE",
+    "tvg_id": "NRWISION HD DE",
+    "tvg_name": "NRWISION HD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/natgeowildde.png"
+    "logo": "https://iptvdashboard.com/logos/germany/nrwision-de.png"
   },
   {
     "tvg_id": "National Geographic DE",
@@ -1140,10 +1272,10 @@
     "logo": "http://tugapt.com/picons/nationalgeographichdde.png"
   },
   {
-    "tvg_id": "Nick.Jr. DE",
-    "tvg_name": "Nick Jr. HD DE",
+    "tvg_id": "National Geographic Wild HD DE",
+    "tvg_name": "Nat Geo Wild DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/nickjr.png"
+    "logo": "http://tugapt.com/picons/natgeowildde.png"
   },
   {
     "tvg_id": "Nick DE",
@@ -1152,16 +1284,28 @@
     "logo": "http://tugapt.com/picons/nickelodeonde.png"
   },
   {
+    "tvg_id": "Nick.Jr. DE",
+    "tvg_name": "Nick Jr. HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/nickjr.png"
+  },
+  {
     "tvg_id": "Nicktoons DE",
     "tvg_name": "Nicktoons DE",
     "group": "Germany",
     "logo": "https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/germany/nick-toons-de.png"
   },
   {
-    "tvg_id": "NOW US DE",
-    "tvg_name": "Now [US] FHD DE",
+    "tvg_id": "Nitro DE",
+    "tvg_name": "RTL Nitro HD DE",
     "group": "Germany",
-    "logo": ""
+    "logo": "http://tugapt.com/picons/rtlnitrode.png"
+  },
+  {
+    "tvg_id": "ONE HD DE",
+    "tvg_name": "One TV HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/onetvhdde.png"
   },
   {
     "tvg_id": "ORF 2 DE",
@@ -1176,22 +1320,34 @@
     "logo": "http://tugapt.com/picons/orfeinshdde.png"
   },
   {
-    "tvg_id": "ONE HD DE",
-    "tvg_name": "One TV HD DE",
+    "tvg_id": "Oberpfalz TV DE",
+    "tvg_name": "Oberpfalz TV DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/onetvhdde.png"
+    "logo": "http://tugapt.com/picons/oberpfalztv.png"
   },
   {
-    "tvg_id": "Health TV DE",
-    "tvg_name": "Pearl TV HD DE",
+    "tvg_id": "One Terra FHD DE",
+    "tvg_name": "One Terra FHD DE",
     "group": "Germany",
-    "logo": "https://www.healthtv.de/img/healthtv_logo.png"
+    "logo": "https://iptvdashboard.com/logos/germany/oneterra-de.png"
   },
   {
-    "tvg_id": "phoenix DE",
-    "tvg_name": "Phoenix HD DE",
+    "tvg_id": "Out TV FHD DE",
+    "tvg_name": "Out TV FHD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/phoenixhdde.png"
+    "logo": "https://iptvdashboard.com/logos/germany/outtv-de.png"
+  },
+  {
+    "tvg_id": "PULS 8 DE",
+    "tvg_name": "Puls 8 HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/pulsacht.png"
+  },
+  {
+    "tvg_id": "Pearl TV FHD DE",
+    "tvg_name": "Pearl TV FHD DE",
+    "group": "Germany",
+    "logo": "https://www.lyngsat-logo.com/logo/tv/pp/pearl-tv-de.png"
   },
   {
     "tvg_id": "Pro7 DE",
@@ -1212,16 +1368,10 @@
     "logo": "http://tugapt.com/picons/prosiebenmaxxhdde.png"
   },
   {
-    "tvg_id": "PULS 8 DE",
-    "tvg_name": "Puls 8 HD DE",
+    "tvg_id": "QVC DE",
+    "tvg_name": "QVC DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/pulsacht.png"
-  },
-  {
-    "tvg_id": "QVC ZWEI DE",
-    "tvg_name": "QVC 2 FHD DE",
-    "group": "Germany",
-    "logo": "https://a2.tvspielfilm.de/images/tv/sender/mini/qvcp.webp"
+    "logo": "http://tugapt.com/picons/qvcde.png"
   },
   {
     "tvg_id": "QVC Style DE",
@@ -1230,10 +1380,22 @@
     "logo": "http://tugapt.com/picons/qvcbeautyandstylede.png"
   },
   {
-    "tvg_id": "QVC DE",
-    "tvg_name": "QVC DE",
+    "tvg_id": "QVC ZWEI DE",
+    "tvg_name": "QVC 2 FHD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/qvcde.png"
+    "logo": "https://a2.tvspielfilm.de/images/tv/sender/mini/qvcp.webp"
+  },
+  {
+    "tvg_id": "RBB DE",
+    "tvg_name": "rbb HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/rbbhdde.png"
+  },
+  {
+    "tvg_id": "RFO HD DE",
+    "tvg_name": "RFO HD DE",
+    "group": "Germany",
+    "logo": "https://img.netzwelt.de/dw1600_dh900_sw208_sh117_sx6_sy51_sr16x9_nu2/picture/original/2020/05/rfo-sender-logo-276006.png"
   },
   {
     "tvg_id": "RTL Crime DE",
@@ -1254,28 +1416,46 @@
     "logo": "http://tugapt.com/picons/rtllivinghdde.png"
   },
   {
-    "tvg_id": "RTLup DE",
-    "tvg_name": "RTL Nitro FHD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/rtlnitrohdde.png"
-  },
-  {
-    "tvg_id": "Nitro DE",
-    "tvg_name": "RTL Nitro HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/rtlnitrode.png"
-  },
-  {
     "tvg_id": "RTL Passion DE",
     "tvg_name": "RTL Passion HD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/rtlpassionde.png"
   },
   {
-    "tvg_id": "Super RTL DE",
-    "tvg_name": "RTL UP DE",
+    "tvg_id": "RTL+ Event 1 FHD DE",
+    "tvg_name": "RTL+ Event 1 FHD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/rtlplus.png"
+    "logo": ""
+  },
+  {
+    "tvg_id": "RTL+ Event 2 FHD DE",
+    "tvg_name": "RTL+ Event 2 FHD DE",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
+    "tvg_id": "RTL+ Event 3 FHD DE",
+    "tvg_name": "RTL+ Event 3 FHD DE",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
+    "tvg_id": "RTL+ Event 4 FHD DE",
+    "tvg_name": "RTL+ Event 4 FHD DE",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
+    "tvg_id": "RTL+ Event 5 FHD DE",
+    "tvg_name": "RTL+ Event 5 FHD DE",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
+    "tvg_id": "RTL+ Event 6 FHD DE",
+    "tvg_name": "RTL+ Event 6 FHD DE",
+    "group": "Germany",
+    "logo": ""
   },
   {
     "tvg_id": "RTLZWEI DE",
@@ -1284,16 +1464,64 @@
     "logo": "http://tugapt.com/picons/rtliihd.png"
   },
   {
+    "tvg_id": "RTLup DE",
+    "tvg_name": "RTL Nitro FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/rtlnitrohdde.png"
+  },
+  {
     "tvg_id": "Romance TV DE",
     "tvg_name": "Romance TV HD DE",
     "group": "Germany",
     "logo": "https://iptvdashboard.com/logos/germany/romancetv-de.png"
   },
   {
-    "tvg_id": "SSS One HD DE",
-    "tvg_name": "S 1 HD DE",
+    "tvg_id": "SAT.1 DE",
+    "tvg_name": "SAT.1 HD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/sky1hdde.png"
+    "logo": "http://tugapt.com/picons/sat1hdde.png"
+  },
+  {
+    "tvg_id": "SAT.1 GOLD DE",
+    "tvg_name": "SAT.1 GOLD HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/sat1goldde.png"
+  },
+  {
+    "tvg_id": "SAT.1 emotions DE",
+    "tvg_name": "SAT.1 emotions DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/sat1emotionsde.png"
+  },
+  {
+    "tvg_id": "SIXX DE",
+    "tvg_name": "SIXX HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/sixxhdde.png"
+  },
+  {
+    "tvg_id": "SONY CHANNEL HD DE",
+    "tvg_name": "Sony TV FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/sonytvhdde.png"
+  },
+  {
+    "tvg_id": "SPORT1 DE",
+    "tvg_name": "Sport1 HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/sport1hdde.png"
+  },
+  {
+    "tvg_id": "SPORTDIGITAL FUSSBALL DE",
+    "tvg_name": "SportDigital HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/sportdigitalde.png"
+  },
+  {
+    "tvg_id": "SSS Atlantic HD DE",
+    "tvg_name": "Sky Atlantic HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skyatlantichdde.png"
   },
   {
     "tvg_id": "SSS Cinema Action HD DE",
@@ -1320,6 +1548,18 @@
     "logo": "http://tugapt.com/picons/skycinemafamilyhdde.png"
   },
   {
+    "tvg_id": "SSS Cinema Fun DE",
+    "tvg_name": "Sky Cinema Fun DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skycinemacomedyhdde.png"
+  },
+  {
+    "tvg_id": "SSS Cinema Premieren HD DE",
+    "tvg_name": "Sky Cinema Premieren HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skycinemahdde.png"
+  },
+  {
     "tvg_id": "SSS Cinema Premieren plus24 DE",
     "tvg_name": "S Cinema Premieren +24 HD DE",
     "group": "Germany",
@@ -1338,10 +1578,28 @@
     "logo": "http://tugapt.com/picons/skycinemaplus1hdde.png"
   },
   {
+    "tvg_id": "SSS Comedy HD DE",
+    "tvg_name": "Sky Comedy FHD DE",
+    "group": "Germany",
+    "logo": "https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/germany/sky-comedy-de.png"
+  },
+  {
+    "tvg_id": "SSS Crime HD DE",
+    "tvg_name": "Sky Cinema Special HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/disneycinemagicde.png"
+  },
+  {
     "tvg_id": "SSS Documentaries HD DE",
     "tvg_name": "S Dokumentaries FHD DE",
     "group": "Germany",
     "logo": ""
+  },
+  {
+    "tvg_id": "SSS Krimi HD DE",
+    "tvg_name": "Sky Krimi DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skykrimide.png"
   },
   {
     "tvg_id": "SSS Nature HD DE",
@@ -1350,10 +1608,10 @@
     "logo": ""
   },
   {
-    "tvg_id": "Sky Select 2 DE",
-    "tvg_name": "S Popcorn Select 2 HD DE",
+    "tvg_id": "SSS One HD DE",
+    "tvg_name": "S 1 HD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/skyselect2hdde.png"
+    "logo": "http://tugapt.com/picons/sky1hdde.png"
   },
   {
     "tvg_id": "SSS Replay HD DE",
@@ -1374,194 +1632,14 @@
     "logo": "http://tugapt.com/picons/skyselecthd.png"
   },
   {
-    "tvg_id": "SSS Select 4 DE",
-    "tvg_name": "S SELECT 4 FHD DE",
+    "tvg_id": "SSS Select 3 DE",
+    "tvg_name": "Sky SELECT 3 FHD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/skyselecthd.png"
   },
   {
-    "tvg_id": "SSS Select 8 DE",
-    "tvg_name": "S Select 8 HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skyselect8hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport 4 DE",
-    "tvg_name": "S Sport 4 HD (Live Event) DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysport4hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport 5 DE",
-    "tvg_name": "S Sport 5 HD (Live Event) DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysport5hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport 7 DE",
-    "tvg_name": "S Sport 7 HD (Live Event) DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysport7hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport 8 DE",
-    "tvg_name": "S Sport 8 HD (Live Event) DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysport8hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport Bundesliga 10 DE",
-    "tvg_name": "S Sport Bundesliga 10 FHD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysportbundesliga10hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport Bundesliga 2 DE",
-    "tvg_name": "S Sport Bundesliga 2 HD (Live Event) DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysportbundesliga2hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport Bundesliga 5 DE",
-    "tvg_name": "S Sport Bundesliga 5 HD (Live Event) DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysportbundesliga5hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport Bundesliga 7 DE",
-    "tvg_name": "S Sport Bundesliga 7 FHD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysportbundesliga7hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport Bundesliga 8 DE",
-    "tvg_name": "S Sport Bundesliga 8 FHD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysportbundesliga8hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport Bundesliga 9 DE",
-    "tvg_name": "S Sport Bundesliga 9 FHD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skysportbundesliga9hdde.png"
-  },
-  {
-    "tvg_id": "SSS Sport F1 DE",
-    "tvg_name": "S Sport F1 HD DE",
-    "group": "Germany",
-    "logo": "https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-f1-de.png"
-  },
-  {
-    "tvg_id": "SAT.1 GOLD DE",
-    "tvg_name": "SAT.1 GOLD HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/sat1goldde.png"
-  },
-  {
-    "tvg_id": "SAT.1 DE",
-    "tvg_name": "SAT.1 HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/sat1hdde.png"
-  },
-  {
-    "tvg_id": "SAT.1 emotions DE",
-    "tvg_name": "SAT.1 emotions DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/sat1emotionsde.png"
-  },
-  {
-    "tvg_id": "SIXX DE",
-    "tvg_name": "SIXX HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/sixxhdde.png"
-  },
-  {
-    "tvg_id": "Spiegel Geschichte DE",
-    "tvg_name": "SPIEGEL Geschichte DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/spiegelgeschichtede.png"
-  },
-  {
-    "tvg_id": "SWR/SR DE",
-    "tvg_name": "SWR HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/swrhdde.png"
-  },
-  {
-    "tvg_id": "ServusTV DE",
-    "tvg_name": "Servus TV HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/servustvhdde.png"
-  },
-  {
-    "tvg_id": "Silverline Movie Channel DE",
-    "tvg_name": "Silverline Movie Channel HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/silverlinemoviechannelhdde.png"
-  },
-  {
-    "tvg_id": "SSS Atlantic HD DE",
-    "tvg_name": "Sky Atlantic HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skyatlantichdde.png"
-  },
-  {
-    "tvg_id": "SSS Cinema Fun DE",
-    "tvg_name": "Sky Cinema Fun DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skycinemacomedyhdde.png"
-  },
-  {
-    "tvg_id": "SSS Cinema Premieren HD DE",
-    "tvg_name": "Sky Cinema Premieren HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skycinemahdde.png"
-  },
-  {
-    "tvg_id": "SSS Select 6 DE",
-    "tvg_name": "Sky Cinema SELECT 6 DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skyselect.png"
-  },
-  {
-    "tvg_id": "SSS Crime HD DE",
-    "tvg_name": "Sky Cinema Special HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/disneycinemagicde.png"
-  },
-  {
-    "tvg_id": "SSS Comedy HD DE",
-    "tvg_name": "Sky Comedy FHD DE",
-    "group": "Germany",
-    "logo": "https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/germany/sky-comedy-de.png"
-  },
-  {
-    "tvg_id": "SSS Krimi HD DE",
-    "tvg_name": "Sky Krimi DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skykrimide.png"
-  },
-  {
-    "tvg_id": "Sky Select 1 DE",
-    "tvg_name": "Sky Popcorn Select 1 HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skyselect1hdde.png"
-  },
-  {
-    "tvg_id": "Sky Select 3 DE",
-    "tvg_name": "Sky Popcorn Select 3 HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skyselect3hdde.png"
-  },
-  {
-    "tvg_id": "Sky Select 4 DE",
-    "tvg_name": "Sky Popcorn Select 4 HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/skyselect4hdde.png"
-  },
-  {
-    "tvg_id": "SSS Select 3 DE",
-    "tvg_name": "Sky SELECT 3 FHD DE",
+    "tvg_id": "SSS Select 4 DE",
+    "tvg_name": "S SELECT 4 FHD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/skyselecthd.png"
   },
@@ -1572,10 +1650,22 @@
     "logo": "http://tugapt.com/picons/skyselecthd.png"
   },
   {
+    "tvg_id": "SSS Select 6 DE",
+    "tvg_name": "Sky Cinema SELECT 6 DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skyselect.png"
+  },
+  {
     "tvg_id": "SSS Select 7 DE",
     "tvg_name": "Sky Select 7 HD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/skyselect7hdde.png"
+  },
+  {
+    "tvg_id": "SSS Select 8 DE",
+    "tvg_name": "S Select 8 HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skyselect8hdde.png"
   },
   {
     "tvg_id": "SSS Showcase DE",
@@ -1614,10 +1704,34 @@
     "logo": "http://tugapt.com/picons/skysport3hdde.png"
   },
   {
+    "tvg_id": "SSS Sport 4 DE",
+    "tvg_name": "S Sport 4 HD (Live Event) DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysport4hdde.png"
+  },
+  {
+    "tvg_id": "SSS Sport 5 DE",
+    "tvg_name": "S Sport 5 HD (Live Event) DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysport5hdde.png"
+  },
+  {
     "tvg_id": "SSS Sport 6 DE",
     "tvg_name": "Sky Sport 6 HD (Live Event) DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/skysport6hdde.png"
+  },
+  {
+    "tvg_id": "SSS Sport 7 DE",
+    "tvg_name": "S Sport 7 HD (Live Event) DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysport7hdde.png"
+  },
+  {
+    "tvg_id": "SSS Sport 8 DE",
+    "tvg_name": "S Sport 8 HD (Live Event) DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysport8hdde.png"
   },
   {
     "tvg_id": "SSS Sport 9 DE",
@@ -1638,6 +1752,18 @@
     "logo": "http://tugapt.com/picons/skysportbundesliga1hdde.png"
   },
   {
+    "tvg_id": "SSS Sport Bundesliga 10 DE",
+    "tvg_name": "S Sport Bundesliga 10 FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysportbundesliga10hdde.png"
+  },
+  {
+    "tvg_id": "SSS Sport Bundesliga 2 DE",
+    "tvg_name": "S Sport Bundesliga 2 HD (Live Event) DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysportbundesliga2hdde.png"
+  },
+  {
     "tvg_id": "SSS Sport Bundesliga 3 DE",
     "tvg_name": "Sky Sport Bundesliga 3 HD (Live Event) DE",
     "group": "Germany",
@@ -1650,10 +1776,40 @@
     "logo": "http://tugapt.com/picons/skysportbundesliga4hdde.png"
   },
   {
+    "tvg_id": "SSS Sport Bundesliga 5 DE",
+    "tvg_name": "S Sport Bundesliga 5 HD (Live Event) DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysportbundesliga5hdde.png"
+  },
+  {
     "tvg_id": "SSS Sport Bundesliga 6 DE",
     "tvg_name": "Sky Sport Bundesliga 6 HD (Live Event) DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/skysportbundesliga6hdde.png"
+  },
+  {
+    "tvg_id": "SSS Sport Bundesliga 7 DE",
+    "tvg_name": "S Sport Bundesliga 7 FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysportbundesliga7hdde.png"
+  },
+  {
+    "tvg_id": "SSS Sport Bundesliga 8 DE",
+    "tvg_name": "S Sport Bundesliga 8 FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysportbundesliga8hdde.png"
+  },
+  {
+    "tvg_id": "SSS Sport Bundesliga 9 DE",
+    "tvg_name": "S Sport Bundesliga 9 FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skysportbundesliga9hdde.png"
+  },
+  {
+    "tvg_id": "SSS Sport F1 DE",
+    "tvg_name": "S Sport F1 HD DE",
+    "group": "Germany",
+    "logo": "https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-f1-de.png"
   },
   {
     "tvg_id": "SSS Sport Golf DE",
@@ -1692,16 +1848,94 @@
     "logo": "https://iptvdashboard.com/logos/germany/skysporttopevent-de.png"
   },
   {
+    "tvg_id": "SWR/SR DE",
+    "tvg_name": "SWR HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/swrhdde.png"
+  },
+  {
+    "tvg_id": "SYFY DE",
+    "tvg_name": "Syfy DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/syfyde.png"
+  },
+  {
+    "tvg_id": "Salve.TV HD DE",
+    "tvg_name": "Salve.TV HD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/salvetv-de.png"
+  },
+  {
+    "tvg_id": "Schlager DELUXE DE",
+    "tvg_name": "Schlager DELUXE DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/schlagerdeluxe.png"
+  },
+  {
+    "tvg_id": "Scooore FHD DE",
+    "tvg_name": "Scooore FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/scooore-de.png"
+  },
+  {
+    "tvg_id": "ServusTV DE",
+    "tvg_name": "Servus TV HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/servustvhdde.png"
+  },
+  {
+    "tvg_id": "Silverline Movie Channel DE",
+    "tvg_name": "Silverline Movie Channel HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/silverlinemoviechannelhdde.png"
+  },
+  {
+    "tvg_id": "Sky Select 1 DE",
+    "tvg_name": "Sky Popcorn Select 1 HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skyselect1hdde.png"
+  },
+  {
+    "tvg_id": "Sky Select 2 DE",
+    "tvg_name": "S Popcorn Select 2 HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skyselect2hdde.png"
+  },
+  {
+    "tvg_id": "Sky Select 3 DE",
+    "tvg_name": "Sky Popcorn Select 3 HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skyselect3hdde.png"
+  },
+  {
+    "tvg_id": "Sky Select 4 DE",
+    "tvg_name": "Sky Popcorn Select 4 HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/skyselect4hdde.png"
+  },
+  {
+    "tvg_id": "Sky Sport BundesLiga 4K DE",
+    "tvg_name": "Sky Sport BundesLiga 4K DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/skysportbundesliga-de.png"
+  },
+  {
+    "tvg_id": "Sky Sport Bundesliga FHD DE",
+    "tvg_name": "Sky Sport Bundesliga FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/skysportbundesliga-de.png"
+  },
+  {
     "tvg_id": "Sonnenklar.TV DE",
     "tvg_name": "Sonnenklar.TV FHD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/sonnenklartv.png"
   },
   {
-    "tvg_id": "SONY CHANNEL HD DE",
-    "tvg_name": "Sony TV FHD DE",
+    "tvg_id": "Spiegel Geschichte DE",
+    "tvg_name": "SPIEGEL Geschichte DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/sonytvhdde.png"
+    "logo": "http://tugapt.com/picons/spiegelgeschichtede.png"
   },
   {
     "tvg_id": "Spiegel TV Wissen DE",
@@ -1710,28 +1944,28 @@
     "logo": "http://tugapt.com/picons/spiegeltvwissenhdde.png"
   },
   {
-    "tvg_id": "SPORT1 DE",
-    "tvg_name": "Sport1 HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/sport1hdde.png"
-  },
-  {
     "tvg_id": "Sport1Plus DE",
     "tvg_name": "Sport1+ FHD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/sport1plushd.png"
   },
   {
-    "tvg_id": "SPORTDIGITAL FUSSBALL DE",
-    "tvg_name": "SportDigital HD DE",
+    "tvg_id": "SportDigital Fussball 2 FHD DE",
+    "tvg_name": "SportDigital Fussball 2 FHD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/sportdigitalde.png"
+    "logo": "https://iptvdashboard.com/logos/germany/sportdigitalfussball2-de.png"
   },
   {
-    "tvg_id": "SYFY DE",
-    "tvg_name": "Syfy DE",
+    "tvg_id": "Sportdigital Edge HD DE",
+    "tvg_name": "Sportdigital Edge HD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/syfyde.png"
+    "logo": "https://i.logos-download.com/114638/34109-s2560-11385a41d422ed08ee34aa9651a15691.png/Sportdigital_EDGE_Logo_2024-s2560.png?dl"
+  },
+  {
+    "tvg_id": "Super RTL DE",
+    "tvg_name": "RTL UP DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/rtlplus.png"
   },
   {
     "tvg_id": "TLC DE",
@@ -1746,16 +1980,34 @@
     "logo": "http://tugapt.com/picons/toggoplusde.png"
   },
   {
-    "tvg_id": "tagesschau24 DE",
-    "tvg_name": "Tagesschau 24 DE",
+    "tvg_id": "TV OBERFRANKEN HD DE",
+    "tvg_name": "TV OBERFRANKEN HD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/tagesschau24de.png"
+    "logo": "https://www.lyngsat-logo.com/logo/tv/tt/tv_oberfranken.png"
+  },
+  {
+    "tvg_id": "TVA Ostbayern HD DE",
+    "tvg_name": "TVA Ostbayern HD DE",
+    "group": "Germany",
+    "logo": "https://www.lyngsat-logo.com/logo/tv/tt/tva_ostbayern_de.png"
   },
   {
     "tvg_id": "Tele 5 DE",
     "tvg_name": "Tele 5 FHD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/tele5de.png"
+  },
+  {
+    "tvg_id": "Travel Channel Deutschland DE",
+    "tvg_name": "Germany Comedy HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/germanycomedyde.png"
+  },
+  {
+    "tvg_id": "Travel XP FHD DE",
+    "tvg_name": "Travel XP FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/travelxp-de.png"
   },
   {
     "tvg_id": "Universal TV HD DE",
@@ -1788,6 +2040,18 @@
     "logo": "http://tugapt.com/picons/wdrhdde.png"
   },
   {
+    "tvg_id": "WELT DE",
+    "tvg_name": "Welt HD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/welt.png"
+  },
+  {
+    "tvg_id": "Waidwerk FHD DE",
+    "tvg_name": "Waidwerk FHD DE",
+    "group": "Germany",
+    "logo": "https://www.lyngsat-logo.com/logo/tv/ww/waidwerk-de.png"
+  },
+  {
     "tvg_id": "Warner TV Comedy DE",
     "tvg_name": "Warner Comedy HD DE",
     "group": "Germany",
@@ -1804,12 +2068,6 @@
     "tvg_name": "Warner Serie HD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/tntseriehdde.png"
-  },
-  {
-    "tvg_id": "WELT DE",
-    "tvg_name": "Welt HD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/welt.png"
   },
   {
     "tvg_id": "Welt der Wunder DE",
@@ -1830,22 +2088,16 @@
     "logo": "http://tugapt.com/picons/zdfde.png"
   },
   {
+    "tvg_id": "ZDF HD DE [AI-Sub_AUD]",
+    "tvg_name": "ZDF HD DE [AI-Sub_AUD]",
+    "group": "Germany",
+    "logo": ""
+  },
+  {
     "tvg_id": "ZDFinfo DE",
     "tvg_name": "ZDFinfo DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/zdfinfode.png"
-  },
-  {
-    "tvg_id": "zdf_neo DE",
-    "tvg_name": "ZDFneo DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/zdfneode.png"
-  },
-  {
-    "tvg_id": "ATV DE",
-    "tvg_name": "a.tv FHD DE",
-    "group": "Germany",
-    "logo": "http://tugapt.com/picons/a.tvhd.png"
   },
   {
     "tvg_id": "arte DE",
@@ -1854,10 +2106,22 @@
     "logo": "http://tugapt.com/picons/artede.png"
   },
   {
-    "tvg_id": "kabel eins classics DE",
-    "tvg_name": "kabel eins CLASSICS FHD DE",
+    "tvg_id": "euronews DE",
+    "tvg_name": "Euronews DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/kabeleinsclassicshdde.png"
+    "logo": "http://tugapt.com/picons/euronews.png"
+  },
+  {
+    "tvg_id": "hr-fernsehen DE",
+    "tvg_name": "HR DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/hrde.png"
+  },
+  {
+    "tvg_id": "k-tv DE",
+    "tvg_name": "K-TV FHD DE",
+    "group": "Germany",
+    "logo": "https://iptvdashboard.com/logos/germany/ktv-de.png"
   },
   {
     "tvg_id": "kabel eins DE",
@@ -1872,16 +2136,40 @@
     "logo": "http://tugapt.com/picons/kabeleinshdde.png"
   },
   {
+    "tvg_id": "kabel eins classics DE",
+    "tvg_name": "kabel eins CLASSICS FHD DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/kabeleinsclassicshdde.png"
+  },
+  {
+    "tvg_id": "münchen.tv DE",
+    "tvg_name": "Munchen TV FHD DE",
+    "group": "Germany",
+    "logo": "https://cdn-radiotime-logos.tunein.com/s78189g.png"
+  },
+  {
     "tvg_id": "ntv DE",
     "tvg_name": "n-tv HD DE",
     "group": "Germany",
     "logo": "http://tugapt.com/picons/ntvde.png"
   },
   {
-    "tvg_id": "RBB DE",
-    "tvg_name": "rbb HD DE",
+    "tvg_id": "phoenix DE",
+    "tvg_name": "Phoenix HD DE",
     "group": "Germany",
-    "logo": "http://tugapt.com/picons/rbbhdde.png"
+    "logo": "http://tugapt.com/picons/phoenixhdde.png"
+  },
+  {
+    "tvg_id": "tagesschau24 DE",
+    "tvg_name": "Tagesschau 24 DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/tagesschau24de.png"
+  },
+  {
+    "tvg_id": "zdf_neo DE",
+    "tvg_name": "ZDFneo DE",
+    "group": "Germany",
+    "logo": "http://tugapt.com/picons/zdfneode.png"
   },
   {
     "tvg_id": "Disney Channel DE",
@@ -1894,12 +2182,6 @@
     "tvg_name": "DISNEY JUNIOR HD HEVC DE",
     "group": "Germany HEVC",
     "logo": ""
-  },
-  {
-    "tvg_id": "euronews (D) DE",
-    "tvg_name": "EURONEWS HEVC DE",
-    "group": "Germany HEVC",
-    "logo": "http://tugapt.com/picons/euronews.png"
   },
   {
     "tvg_id": "Eurosport 1 DE",
@@ -1932,28 +2214,16 @@
     "logo": "https://iptvdashboard.com/logos/germany/kika-de.png"
   },
   {
-    "tvg_id": "Motorvision TV DE",
-    "tvg_name": "MOTORVISION TV HEVC DE",
-    "group": "Germany HEVC",
-    "logo": "https://iptvdashboard.com/logos/germany/motorvisiontv-de.png"
-  },
-  {
     "tvg_id": "MTV HD DE",
     "tvg_name": "MTV HD HEVC DE",
     "group": "Germany HEVC",
     "logo": "https://iptvdashboard.com/logos/germany/mtv-de.png"
   },
   {
-    "tvg_id": "n-tv DE",
-    "tvg_name": "N-TV HEVC DE",
+    "tvg_id": "Motorvision TV DE",
+    "tvg_name": "MOTORVISION TV HEVC DE",
     "group": "Germany HEVC",
-    "logo": "https://iptvdashboard.com/logos/germany/n-tv-de.png"
-  },
-  {
-    "tvg_id": "Nat Geo Wild DE",
-    "tvg_name": "NAT GEO WILD HD HEVC DE",
-    "group": "Germany HEVC",
-    "logo": "https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/united-kingdom/national-geographic-wild-uk.png"
+    "logo": "https://iptvdashboard.com/logos/germany/motorvisiontv-de.png"
   },
   {
     "tvg_id": "NDR FS MV DE",
@@ -1966,6 +2236,18 @@
     "tvg_name": "NDR FS NDS HD HEVC DE",
     "group": "Germany HEVC",
     "logo": "http://tugapt.com/picons/ndrhdde.png"
+  },
+  {
+    "tvg_id": "Nat Geo Wild DE",
+    "tvg_name": "NAT GEO WILD HD HEVC DE",
+    "group": "Germany HEVC",
+    "logo": "https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/united-kingdom/national-geographic-wild-uk.png"
+  },
+  {
+    "tvg_id": "Nitro HD DE",
+    "tvg_name": "RTL NITRO HEVC DE",
+    "group": "Germany HEVC",
+    "logo": ""
   },
   {
     "tvg_id": "PHOENIX DE",
@@ -1992,16 +2274,16 @@
     "logo": ""
   },
   {
-    "tvg_id": "Nitro HD DE",
-    "tvg_name": "RTL NITRO HEVC DE",
-    "group": "Germany HEVC",
-    "logo": ""
-  },
-  {
     "tvg_id": "RTLplus DE",
     "tvg_name": "RTL UP HEVC DE",
     "group": "Germany HEVC",
     "logo": "https://iptvdashboard.com/logos/germany/rtlup-de.png"
+  },
+  {
+    "tvg_id": "SPIEGEL Geschichte DE",
+    "tvg_name": "SPIEGEL GESCHICHTE HD HEVC DE",
+    "group": "Germany HEVC",
+    "logo": "https://iptvdashboard.com/logos/germany/spiegelgeschichte-de.png"
   },
   {
     "tvg_id": "Sat.1 Gold DE",
@@ -2014,12 +2296,6 @@
     "tvg_name": "SERVUSTV HD HEVC DE",
     "group": "Germany HEVC",
     "logo": "https://iptvdashboard.com/logos/germany/servustv-ch.png"
-  },
-  {
-    "tvg_id": "SPIEGEL Geschichte DE",
-    "tvg_name": "SPIEGEL GESCHICHTE HD HEVC DE",
-    "group": "Germany HEVC",
-    "logo": "https://iptvdashboard.com/logos/germany/spiegelgeschichte-de.png"
   },
   {
     "tvg_id": "Syfy DE",
@@ -2052,46 +2328,22 @@
     "logo": "https://iptvdashboard.com/logos/germany/zdf-neo-de.png"
   },
   {
+    "tvg_id": "euronews (D) DE",
+    "tvg_name": "EURONEWS HEVC DE",
+    "group": "Germany HEVC",
+    "logo": "http://tugapt.com/picons/euronews.png"
+  },
+  {
+    "tvg_id": "n-tv DE",
+    "tvg_name": "N-TV HEVC DE",
+    "group": "Germany HEVC",
+    "logo": "https://iptvdashboard.com/logos/germany/n-tv-de.png"
+  },
+  {
     "tvg_id": "Animal Planet GR",
     "tvg_name": "Animal Planet GR",
     "group": "Greece",
     "logo": "http://tugapt.com/picons/animalplanet.png"
-  },
-  {
-    "tvg_id": "Discovery Science GR",
-    "tvg_name": "Dion TV GR",
-    "group": "Greece",
-    "logo": "http://tugapt.com/picons/discoveryscience.png"
-  },
-  {
-    "tvg_id": "IDX GR",
-    "tvg_name": "Discovery IDX HD GR",
-    "group": "Greece",
-    "logo": "http://tugapt.com/picons/investigationdiscoveryxtra.png"
-  },
-  {
-    "tvg_id": "Disney Junior GR",
-    "tvg_name": "Disney Junior GR",
-    "group": "Greece",
-    "logo": "http://tugapt.com/picons/disneyjunior.png"
-  },
-  {
-    "tvg_id": "Eurosport 2 GR",
-    "tvg_name": "Eurosport 2 GR",
-    "group": "Greece",
-    "logo": "http://tugapt.com/picons/eurosport2.png"
-  },
-  {
-    "tvg_id": "Nat Geo Wild HD GR",
-    "tvg_name": "Nat Geo Wild FHD GR",
-    "group": "Greece",
-    "logo": "http://tugapt.com/picons/natgeowildhd.png"
-  },
-  {
-    "tvg_id": "National Geographic GR",
-    "tvg_name": "National Geographic FHD GR",
-    "group": "Greece",
-    "logo": "http://tugapt.com/picons/nationalgeographichd.png"
   },
   {
     "tvg_id": "COSMOTE Cinema 1 HD GR",
@@ -2164,6 +2416,42 @@
     "tvg_name": "OTE Sport 8 HD GR",
     "group": "Greece",
     "logo": "http://tugapt.com/picons/otesport8hd.png"
+  },
+  {
+    "tvg_id": "Discovery Science GR",
+    "tvg_name": "Dion TV GR",
+    "group": "Greece",
+    "logo": "http://tugapt.com/picons/discoveryscience.png"
+  },
+  {
+    "tvg_id": "Disney Junior GR",
+    "tvg_name": "Disney Junior GR",
+    "group": "Greece",
+    "logo": "http://tugapt.com/picons/disneyjunior.png"
+  },
+  {
+    "tvg_id": "Eurosport 2 GR",
+    "tvg_name": "Eurosport 2 GR",
+    "group": "Greece",
+    "logo": "http://tugapt.com/picons/eurosport2.png"
+  },
+  {
+    "tvg_id": "IDX GR",
+    "tvg_name": "Discovery IDX HD GR",
+    "group": "Greece",
+    "logo": "http://tugapt.com/picons/investigationdiscoveryxtra.png"
+  },
+  {
+    "tvg_id": "Nat Geo Wild HD GR",
+    "tvg_name": "Nat Geo Wild FHD GR",
+    "group": "Greece",
+    "logo": "http://tugapt.com/picons/natgeowildhd.png"
+  },
+  {
+    "tvg_id": "National Geographic GR",
+    "tvg_name": "National Geographic FHD GR",
+    "group": "Greece",
+    "logo": "http://tugapt.com/picons/nationalgeographichd.png"
   },
   {
     "tvg_id": "STAR GR",
@@ -2266,36 +2554,6 @@
     "tvg_name": "N1 SRB FHD VIP ex-Yu",
     "group": "Srbija-Serbia",
     "logo": "https://static.epg.best/rs/N1.rs.png"
-  },
-  {
-    "tvg_id": "TeleClub Star CH",
-    "tvg_name": "Blue Action FHD CH",
-    "group": "Switzerland",
-    "logo": "https://tvepg.eu/img/switzerland/logo/blue_action.png"
-  },
-  {
-    "tvg_id": "TeleClub Cinema CH",
-    "tvg_name": "Blue Prime FHD CH",
-    "group": "Switzerland",
-    "logo": "https://tvepg.eu/img/switzerland/logo/blue_prime.png"
-  },
-  {
-    "tvg_id": "TeleClub Sport 1 CH",
-    "tvg_name": "Blue Sport 1 FHD CH",
-    "group": "Switzerland",
-    "logo": "https://img.sport-tv-guide.live/images/tv-station-blue-sport-1-251.png"
-  },
-  {
-    "tvg_id": "TeleClub Sport 2 CH",
-    "tvg_name": "Blue Sport 2 FHD CH",
-    "group": "Switzerland",
-    "logo": "https://img.sport-tv-guide.live/images/tv-station-blue-sport-2-312.png"
-  },
-  {
-    "tvg_id": "TeleClub Prime CH",
-    "tvg_name": "Blue Stars FHD CH",
-    "group": "Switzerland",
-    "logo": "https://tvepg.eu/img/switzerland/logo/blue_stars.png"
   },
   {
     "tvg_id": "Comedy HD - VIVA HD CH",
@@ -2424,22 +2682,52 @@
     "logo": "http://tugapt.com/picons/tv25hdch.png"
   },
   {
-    "tvg_id": "Tele Top HD CH",
-    "tvg_name": "Tele 1 FHD CH",
-    "group": "Switzerland",
-    "logo": "http://tugapt.com/picons/teletop.png"
-  },
-  {
     "tvg_id": "Tele M1 HD CH",
     "tvg_name": "Tele M1 FHD CH",
     "group": "Switzerland",
     "logo": "http://tugapt.com/picons/telem1.png"
   },
   {
+    "tvg_id": "Tele Top HD CH",
+    "tvg_name": "Tele 1 FHD CH",
+    "group": "Switzerland",
+    "logo": "http://tugapt.com/picons/teletop.png"
+  },
+  {
+    "tvg_id": "TeleClub Cinema CH",
+    "tvg_name": "Blue Prime FHD CH",
+    "group": "Switzerland",
+    "logo": "https://tvepg.eu/img/switzerland/logo/blue_prime.png"
+  },
+  {
     "tvg_id": "TeleClub Discovery Channel HD CH",
     "tvg_name": "TeleClub Discovey Channel FHD CH",
     "group": "Switzerland",
     "logo": "http://tugapt.com/picons/discoverychannelhd.png"
+  },
+  {
+    "tvg_id": "TeleClub Prime CH",
+    "tvg_name": "Blue Stars FHD CH",
+    "group": "Switzerland",
+    "logo": "https://tvepg.eu/img/switzerland/logo/blue_stars.png"
+  },
+  {
+    "tvg_id": "TeleClub Sport 1 CH",
+    "tvg_name": "Blue Sport 1 FHD CH",
+    "group": "Switzerland",
+    "logo": "https://img.sport-tv-guide.live/images/tv-station-blue-sport-1-251.png"
+  },
+  {
+    "tvg_id": "TeleClub Sport 2 CH",
+    "tvg_name": "Blue Sport 2 FHD CH",
+    "group": "Switzerland",
+    "logo": "https://img.sport-tv-guide.live/images/tv-station-blue-sport-2-312.png"
+  },
+  {
+    "tvg_id": "TeleClub Star CH",
+    "tvg_name": "Blue Action FHD CH",
+    "group": "Switzerland",
+    "logo": "https://tvepg.eu/img/switzerland/logo/blue_action.png"
   },
   {
     "tvg_id": "Telebasel HD CH",
@@ -2492,12 +2780,6 @@
   {
     "tvg_id": "BravoEast.us",
     "tvg_name": "Bravo HD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "KCBSDT1.us",
-    "tvg_name": "CBS HD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2592,12 +2874,6 @@
     "logo": ""
   },
   {
-    "tvg_id": "ESPNUS.us",
-    "tvg_name": "ESPN 1 HD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
     "tvg_id": "ESPN2US.us",
     "tvg_name": "ESPN 2 FHD VIP US",
     "group": "United States VIP",
@@ -2610,20 +2886,14 @@
     "logo": ""
   },
   {
+    "tvg_id": "ESPNUS.us",
+    "tvg_name": "ESPN 1 HD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
     "tvg_id": "FOX (KSWB) San Diego, CA US",
     "tvg_name": "FOX San Diego HD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "FXEast.us",
-    "tvg_name": "FX HD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "FoxDeportes.us",
-    "tvg_name": "Fox Deportes HD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2652,6 +2922,18 @@
     "logo": ""
   },
   {
+    "tvg_id": "FXEast.us",
+    "tvg_name": "FX HD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "FoxDeportes.us",
+    "tvg_name": "Fox Deportes HD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
     "tvg_id": "Freeform - Pacific Feed US",
     "tvg_name": "Free Form HD VIP US",
     "group": "United States VIP",
@@ -2664,6 +2946,12 @@
     "logo": ""
   },
   {
+    "tvg_id": "HBO Plus Caribbean US",
+    "tvg_name": "HBO Plus West FHD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
     "tvg_id": "HBO2West.us",
     "tvg_name": "HBO 2 FHD VIP US",
     "group": "United States VIP",
@@ -2672,12 +2960,6 @@
   {
     "tvg_id": "HBOFamilyEast.us",
     "tvg_name": "HBO Family HD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "HBO Plus Caribbean US",
-    "tvg_name": "HBO Plus West FHD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2718,6 +3000,12 @@
     "logo": ""
   },
   {
+    "tvg_id": "KCBSDT1.us",
+    "tvg_name": "CBS HD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
     "tvg_id": "LifetimeEast.us",
     "tvg_name": "Lifetime HD VIP US",
     "group": "United States VIP",
@@ -2726,6 +3014,12 @@
   {
     "tvg_id": "MLB Network US",
     "tvg_name": "MLB Network HD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "MOVIEplex - Pacific US",
+    "tvg_name": "MoviePlex FHD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2742,12 +3036,6 @@
     "logo": ""
   },
   {
-    "tvg_id": "MOVIEplex - Pacific US",
-    "tvg_name": "MoviePlex FHD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
     "tvg_id": "NFL Network US",
     "tvg_name": "NFL Now HD VIP US",
     "group": "United States VIP",
@@ -2760,16 +3048,16 @@
     "logo": ""
   },
   {
-    "tvg_id": "NationalGeographicWild.us",
-    "tvg_name": "Nat. Geo Wild HD VIP US",
-    "group": "United States VIP",
-    "logo": "http://tugapt.com/picons/natgeowildhdnl.png"
-  },
-  {
     "tvg_id": "NationalGeographicEast.us",
     "tvg_name": "Nat. Geographic HD VIP US",
     "group": "United States VIP",
     "logo": ""
+  },
+  {
+    "tvg_id": "NationalGeographicWild.us",
+    "tvg_name": "Nat. Geo Wild HD VIP US",
+    "group": "United States VIP",
+    "logo": "http://tugapt.com/picons/natgeowildhdnl.png"
   },
   {
     "tvg_id": "OprahWinfreyNetworkEast.us",
@@ -2784,20 +3072,14 @@
     "logo": ""
   },
   {
-    "tvg_id": "ReelzChannel US",
-    "tvg_name": "Reelz HD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
     "tvg_id": "RETROplex - Pacific US",
     "tvg_name": "RetroPlex FHD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
   {
-    "tvg_id": "SundanceTV - West US",
-    "tvg_name": "SUNDANCE FHD VIP US",
+    "tvg_id": "ReelzChannel US",
+    "tvg_name": "Reelz HD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2832,8 +3114,8 @@
     "logo": ""
   },
   {
-    "tvg_id": "Sportsnet360.ca",
-    "tvg_name": "Sportsnet 360 HD VIP US",
+    "tvg_id": "SpectrumSportsNet.us",
+    "tvg_name": "Sportsnet West HD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2844,38 +3126,14 @@
     "logo": ""
   },
   {
+    "tvg_id": "Sportsnet360.ca",
+    "tvg_name": "Sportsnet 360 HD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
     "tvg_id": "SportsnetOntario.ca",
     "tvg_name": "Sportsnet Ontario HD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "SpectrumSportsNet.us",
-    "tvg_name": "Sportsnet West HD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "Starz In Black - Pacific US",
-    "tvg_name": "Starz Black FHD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "StarzCinemaEast.us",
-    "tvg_name": "Starz Cinema East FHD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "StarzCinemaWest.us",
-    "tvg_name": "Starz Cinema West FHD VIP US",
-    "group": "United States VIP",
-    "logo": ""
-  },
-  {
-    "tvg_id": "Starz Comedy - Pacific US",
-    "tvg_name": "Starz Comedy FHD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2886,14 +3144,20 @@
     "logo": ""
   },
   {
-    "tvg_id": "Starz Edge - Pacific US",
-    "tvg_name": "Starz Edge FHD VIP US",
+    "tvg_id": "Starz - Pacific US",
+    "tvg_name": "Starz FHD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
   {
-    "tvg_id": "Starz Encore Westerns - Pacific US",
-    "tvg_name": "Starz Edge West FHD VIP US",
+    "tvg_id": "Starz Comedy - Pacific US",
+    "tvg_name": "Starz Comedy FHD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "Starz Edge - Pacific US",
+    "tvg_name": "Starz Edge FHD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2928,14 +3192,38 @@
     "logo": ""
   },
   {
-    "tvg_id": "Starz - Pacific US",
-    "tvg_name": "Starz FHD VIP US",
+    "tvg_id": "Starz Encore Westerns - Pacific US",
+    "tvg_name": "Starz Edge West FHD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "Starz In Black - Pacific US",
+    "tvg_name": "Starz Black FHD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
   {
     "tvg_id": "Starz Kids and Family - Pacific US",
     "tvg_name": "Starz Kids &amp; Family FHD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "StarzCinemaEast.us",
+    "tvg_name": "Starz Cinema East FHD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "StarzCinemaWest.us",
+    "tvg_name": "Starz Cinema West FHD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "SundanceTV - West US",
+    "tvg_name": "SUNDANCE FHD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2988,6 +3276,12 @@
     "logo": ""
   },
   {
+    "tvg_id": "beIN Sports 10 ARB",
+    "tvg_name": "beIN Sports Premium 3 FHD HEVC VIP SPORTS",
+    "group": "VIP Sports",
+    "logo": ""
+  },
+  {
     "tvg_id": "beIN Sports 2 ARB",
     "tvg_name": "beIN Sports 2 FHD HEVC VIP SPORTS",
     "group": "VIP Sports",
@@ -3032,12 +3326,6 @@
   {
     "tvg_id": "beIN Sports 9 ARB",
     "tvg_name": "beIN Sports Premium 2 FHD HEVC VIP SPORTS",
-    "group": "VIP Sports",
-    "logo": ""
-  },
-  {
-    "tvg_id": "beIN Sports 10 ARB",
-    "tvg_name": "beIN Sports Premium 3 FHD HEVC VIP SPORTS",
     "group": "VIP Sports",
     "logo": ""
   }
