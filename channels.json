@@ -2742,6 +2742,12 @@
     "logo": ""
   },
   {
+    "tvg_id": "A&E HD VIP US",
+    "tvg_name": "A&E HD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
     "tvg_id": "ABC News Live US",
     "tvg_name": "ABC News FHD VIP US",
     "group": "United States VIP",
@@ -2928,6 +2934,12 @@
     "logo": ""
   },
   {
+    "tvg_id": "Food Network HD VIP US",
+    "tvg_name": "Food Network HD VIP US",
+    "group": "United States VIP",
+    "logo": "http://tugapt.com/picons/foodnetwork.png"
+  },
+  {
     "tvg_id": "FoxDeportes.us",
     "tvg_name": "Fox Deportes HD VIP US",
     "group": "United States VIP",
@@ -2936,6 +2948,12 @@
   {
     "tvg_id": "Freeform - Pacific Feed US",
     "tvg_name": "Free Form HD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "GSN HD VIP US",
+    "tvg_name": "GSN HD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
@@ -2988,6 +3006,12 @@
     "logo": ""
   },
   {
+    "tvg_id": "History HD VIP US",
+    "tvg_name": "History HD VIP US",
+    "group": "United States VIP",
+    "logo": "http://tugapt.com/picons/historyhdpl.png"
+  },
+  {
     "tvg_id": "INDIEplex - Pacific US",
     "tvg_name": "IndiePlex FHD VIP US",
     "group": "United States VIP",
@@ -3032,6 +3056,12 @@
   {
     "tvg_id": "MovieMax.us",
     "tvg_name": "MovieMax FHD VIP US",
+    "group": "United States VIP",
+    "logo": ""
+  },
+  {
+    "tvg_id": "NFL Network HD VIP US",
+    "tvg_name": "NFL Network HD VIP US",
     "group": "United States VIP",
     "logo": ""
   },
